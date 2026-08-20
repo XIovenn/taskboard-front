@@ -1,0 +1,13 @@
+.header{
+    text-align:center;
+    padding:40px 20px;
+}
+.header h1{
+    font-size:3.5rem;
+    color:#cae63e;
+    margin-bottom:16px;
+}
+.header p{
+    font-size:1.3rem;
+    color:#8ba052;
+}
